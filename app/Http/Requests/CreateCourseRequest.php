@@ -4,6 +4,7 @@ namespace App\Http\Requests;
 
 use Illuminate\Contracts\Validation\ValidationRule;
 use Illuminate\Foundation\Http\FormRequest;
+use Override;
 
 class CreateCourseRequest extends FormRequest
 {
@@ -26,6 +27,16 @@ class CreateCourseRequest extends FormRequest
             'name' => ['required'],
             'description' => [],
             'slug' => ['required', 'unique:courses,slug'],
+        ];
+    }
+
+    #[Override]
+    public function messages(): array
+    {
+        return [
+            'name.required' => 'name harus diisi',
+            'slug.required' => 'slug harus diisi',
+            'slug.unique' => 'slug sudah terdaftar di course lain',
         ];
     }
 }

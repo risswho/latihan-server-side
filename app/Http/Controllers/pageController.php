@@ -8,7 +8,7 @@ class pageController extends Controller
 {
     public function login()
     {
-        return view('login');
+        return view('auth.login');
     }
 
     public function dashboard()
@@ -18,7 +18,7 @@ class pageController extends Controller
 
     public function register()
     {
-        return view('register');
+        return view('auth.register');
     }
 
     public function create()

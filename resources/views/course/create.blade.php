@@ -10,6 +10,10 @@
                 <input type="text" name="name" id="name" class="border">
             </div>
 
+            @error('name')
+                <p>{{ $message }}</p>
+            @enderror
+
             <div>
                 <div>
                     <label for="">slug</label>
@@ -18,6 +22,10 @@
                 <div>
                     <input type="text" name="slug" id="slug" class="border">
                 </div>
+
+                @error('slug')
+                    <p>{{ $message }}</p>
+                @enderror
             </div>
 
             <div>

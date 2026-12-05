@@ -7,5 +7,7 @@
 </head>
 <body>
     <h1>haloo</h1>
+
+    <a href="/course/create">tambah course</a>
 </body>
 </html>
