@@ -9,5 +9,6 @@
     <h1>haloo</h1>
 
     <a href="/course/create">tambah course</a>
+    <a href="/course/edit/{id}">edit course</a>
 </body>
 </html>

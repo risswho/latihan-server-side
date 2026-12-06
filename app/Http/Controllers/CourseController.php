@@ -20,4 +20,17 @@ class CourseController extends Controller
             'data' => $course,
         ]);
     }
+
+    public function edit(CreateCourseRequest $request, $id)
+    {
+        $data = $request->validated();
+
+        $course = Course::where('id', $id)->update($data);
+
+        return response()->json([
+            'message' => 'edit berhasil',
+            'status' => true,
+            'course' => $course,
+        ]);
+    }
 }

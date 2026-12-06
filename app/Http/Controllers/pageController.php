@@ -25,4 +25,9 @@ class pageController extends Controller
     {
         return view('course.create');
     }
+    
+    public function edit()
+    {
+        return view('course.edit');
+    }
 }
