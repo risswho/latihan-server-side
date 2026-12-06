@@ -8,6 +8,7 @@
 <body>
     <h1>haloo</h1>
 
+    <a href="/course/all">Lihat semua data course</a>
     <a href="/course/create">tambah course</a>
     <a href="/course/edit/{id}">edit course</a>
 </body>

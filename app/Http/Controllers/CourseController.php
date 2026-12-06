@@ -8,6 +8,16 @@ use Illuminate\Http\Request;
 
 class CourseController extends Controller
 {
+    public function all()
+    {
+        $allData = Course::all();
+
+        return response()->json([
+            'message' => 'berhasil melihat semua course',
+            'course' => $allData,
+            'status' => true,
+        ]);
+    }
     public function create(CreateCourseRequest $request)
     {
         $data = $request->validated();

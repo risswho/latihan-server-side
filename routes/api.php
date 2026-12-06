@@ -14,6 +14,7 @@ Route::post('/register', [AuthController::class, 'register']);
 Route::post('/login', [AuthController::class, 'login']);
 Route::middleware('auth:sanctum')->group( function () {
     Route::get('/logout', [AuthController::class, 'logout']);
+    Route::get('/course/all', [CourseController::class, 'all']);
     Route::post('/course/create', [CourseController::class, 'create']);
     Route::put('/course/edit/{id}', [CourseController::class, 'edit']);
 });
